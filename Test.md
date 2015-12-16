@@ -1,5 +1,5 @@
 this is test file
-```c_cpp
+```cpp
 int main()
 {
  return 1;
