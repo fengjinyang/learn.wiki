@@ -1,5 +1,5 @@
 int main()
 {
-	// Creating a new branch is quick.
+	//reating a new branch is quick AND simple.
 	return 0;
 }
