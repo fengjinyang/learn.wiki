@@ -1,5 +1,9 @@
 int main()
 {
-	//reating a new branch is quick AND simple.
+<<<<<<< Updated upstream
+	//fix bug.
+=======
+	// does nothing.
+>>>>>>> Stashed changes
 	return 0;
 }
