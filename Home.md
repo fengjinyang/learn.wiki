@@ -1,7 +1,16 @@
 Welcome to the learn wiki!   [openth.org](http://www.openth.org)     
-![gushu](http://att.newsmth.net/att.php?p.1349.1078594.550.jpg)
-if you want to get the project lastest source, plz go to <http://www.openthos.org>
 
+~~if you want to get the project lastest source,~~  
+
+**plz go to <http://www.openthos.org>**
+
+> Zzz
+ >> z
+
+    test long text: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+
+A[^A]  
+[^A] http://www.baidu.com
 
 ABCD | EFGH | IGKL
 ---|------|----
