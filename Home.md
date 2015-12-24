@@ -9,8 +9,8 @@ Welcome to the learn wiki!   [openth.org](http://www.openth.org)
 
     test long text: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
-A[^A]  
-[^A] http://www.baidu.com
+[A][1]
+[1] http://www.baidu.com
 
 ABCD | EFGH | IGKL
 ---|------|----
